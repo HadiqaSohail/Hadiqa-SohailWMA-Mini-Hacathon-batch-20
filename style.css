@@ -1,0 +1,26 @@
+*/{
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+}
+.hero-section{
+    position: relative;
+    top: 100px;
+    left: 350px;
+}
+.hero-image{
+    position: relative;
+    top: -310px;
+    left: 700px;
+}
+.card{
+    position: relative;
+    left: 400px;
+    top: -100px;
+}
+.logo{
+    position: relative;
+    left: 100px;
+}
